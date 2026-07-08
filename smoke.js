@@ -1,4 +1,4 @@
-// Headless smoke test for trailer-race.html
+// Headless smoke test for index.html
 const fs = require('fs');
 
 // ---------- stubs ----------
@@ -50,7 +50,7 @@ global.performance = { now: () => Date.now() };
 // no AudioContext -> Snd.init() no-ops gracefully
 
 // ---------- load game ----------
-const html = fs.readFileSync(process.argv[2] || 'trailer-race.html', 'utf8');
+const html = fs.readFileSync(process.argv[2] || 'index.html', 'utf8');
 const src = html.match(/<script>([\s\S]*)<\/script>/)[1];
 let failures = 0;
 function fail(msg){ failures++; console.log('FAIL:', msg); }

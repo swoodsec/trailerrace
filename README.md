@@ -1,6 +1,6 @@
 # Trailer Race
 
-A top-down 2D dirt-track racing game in a single HTML file. No build step, no dependencies — open `trailer-race.html` in a browser and race.
+A top-down 2D dirt-track racing game in a single HTML file. No build step, no dependencies — open `index.html` in a browser and race.
 
 ## The Gimmick
 
@@ -28,8 +28,8 @@ A truck hauling a flatbed trailer circles a half-mile dirt oval. First car to dr
 
 ## Development
 
-Everything lives in `trailer-race.html` (HTML + CSS + canvas JS). `smoke.js` is a headless Node test harness that stubs the DOM/canvas and simulates full races:
+Everything lives in `index.html` (HTML + CSS + canvas JS). `smoke.js` is a headless Node test harness that stubs the DOM/canvas and simulates full races:
 
 ```
-node smoke.js trailer-race.html
+node smoke.js index.html
 ```
